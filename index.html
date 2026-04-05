@@ -1,0 +1,1019 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="" />
+  <title>CalcTools · Thai & English</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" />
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body class="min-h-dvh bg-slate-100 font-sans text-slate-800 antialiased">
+  <header class="border-b border-slate-200 bg-white">
+    <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-4 sm:px-6">
+      <a href="#panel-hub" data-panel="hub" data-i18n-aria="brandHomeAria" class="group flex shrink-0 items-center gap-3 rounded-lg text-slate-800 outline-none ring-blue-500/40 transition hover:text-blue-800 focus-visible:ring-2">
+        <span class="text-blue-600/75 shrink-0 transition group-hover:text-blue-600" aria-hidden="true">
+          <svg class="h-7 w-7 sm:h-8 sm:w-8" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 3h10a2 2 0 012 2v14a2 2 0 01-2 2H7a2 2 0 01-2-2V5a2 2 0 012-2z" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round" fill="currentColor" fill-opacity="0.08"/><path d="M8 7.25h8M8 10h4.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><circle cx="9" cy="14.5" r="1.15" fill="currentColor" opacity="0.85"/><circle cx="12" cy="14.5" r="1.15" fill="currentColor" opacity="0.85"/><circle cx="15" cy="14.5" r="1.15" fill="currentColor" opacity="0.85"/><circle cx="9" cy="17.75" r="1.15" fill="currentColor" opacity="0.85"/><circle cx="15" cy="17.75" r="1.15" fill="currentColor" opacity="0.85"/><rect x="10.35" y="16.6" width="3.3" height="2.5" rx=".45" fill="currentColor" opacity="0.85"/></svg>
+        </span>
+        <span class="font-display text-lg font-bold tracking-tight sm:text-xl" data-i18n="siteName">CalcTools</span>
+      </a>
+      <div class="flex items-center gap-1 rounded-md border border-slate-200 bg-slate-50 p-1" role="group" data-i18n-aria="langHint">
+        <button type="button" class="lang-btn is-active" data-lang="th" aria-pressed="true" data-i18n="langTh">ไทย</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false" data-i18n="langEn">English</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mx-auto max-w-6xl px-4 py-6 sm:px-6 lg:py-8">
+    <p class="mb-6 max-w-3xl text-sm text-slate-600" data-i18n="brandSub">สลับภาษาไทย / อังกฤษ · ใช้ในชีวิตประจำวัน · คำนวณในเบราว์เซอร์เท่านั้น</p>
+
+    <div class="min-w-0 space-y-8">
+        <!-- Hub (home) -->
+        <section id="panel-hub" class="panel is-visible space-y-4" aria-labelledby="title-hub">
+            <h1 id="title-hub" class="font-display text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl" data-i18n="hubTitle"></h1>
+            <p class="mt-3 max-w-2xl text-sm leading-relaxed text-slate-600" data-i18n="hubLead"></p>
+            <div class="mt-10 space-y-10">
+              <section class="hub-category" aria-labelledby="hub-cat-general">
+                <h2 id="hub-cat-general" class="hub-category-title" data-i18n="catGeneral"></h2>
+                <div class="mt-4 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+                  <a href="#panel-calc" data-panel="calc" class="hub-tile"><span data-i18n="navCalc"></span><span class="text-slate-400" aria-hidden="true">→</span></a>
+                  <a href="#panel-percent" data-panel="percent" class="hub-tile"><span data-i18n="navPercent"></span><span class="text-slate-400" aria-hidden="true">→</span></a>
+                  <a href="#panel-discount" data-panel="discount" class="hub-tile"><span data-i18n="navDiscount"></span><span class="text-slate-400" aria-hidden="true">→</span></a>
+                  <a href="#panel-vat" data-panel="vat" class="hub-tile"><span data-i18n="navVat"></span><span class="text-slate-400" aria-hidden="true">→</span></a>
+                  <a href="#panel-tip" data-panel="tip" class="hub-tile"><span data-i18n="navTip"></span><span class="text-slate-400" aria-hidden="true">→</span></a>
+                  <a href="#panel-split" data-panel="split" class="hub-tile"><span data-i18n="navSplit"></span><span class="text-slate-400" aria-hidden="true">→</span></a>
+                  <a href="#panel-currency" data-panel="currency" class="hub-tile"><span data-i18n="navCurrency"></span><span class="text-slate-400" aria-hidden="true">→</span></a>
+                  <a href="#panel-read" data-panel="read" class="hub-tile"><span data-i18n="navRead"></span><span class="text-slate-400" aria-hidden="true">→</span></a>
+                </div>
+              </section>
+              <section class="hub-category" aria-labelledby="hub-cat-health">
+                <h2 id="hub-cat-health" class="hub-category-title" data-i18n="catHealth"></h2>
+                <div class="mt-4 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+                  <a href="#panel-bmi" data-panel="bmi" class="hub-tile"><span data-i18n="navBmi"></span><span class="text-slate-400" aria-hidden="true">→</span></a>
+                  <a href="#panel-height" data-panel="height" class="hub-tile"><span data-i18n="navHeight"></span><span class="text-slate-400" aria-hidden="true">→</span></a>
+                  <a href="#panel-age" data-panel="age" class="hub-tile"><span data-i18n="navAge"></span><span class="text-slate-400" aria-hidden="true">→</span></a>
+                  <a href="#panel-calories" data-panel="calories" class="hub-tile"><span data-i18n="navCalories"></span><span class="text-slate-400" aria-hidden="true">→</span></a>
+                </div>
+              </section>
+              <section class="hub-category" aria-labelledby="hub-cat-finance">
+                <h2 id="hub-cat-finance" class="hub-category-title" data-i18n="catFinance"></h2>
+                <div class="mt-4 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+                  <a href="#panel-loan" data-panel="loan" class="hub-tile"><span data-i18n="navLoan"></span><span class="text-slate-400" aria-hidden="true">→</span></a>
+                  <a href="#panel-compound" data-panel="compound" class="hub-tile"><span data-i18n="navCompound"></span><span class="text-slate-400" aria-hidden="true">→</span></a>
+                  <a href="#panel-gold" data-panel="gold" class="hub-tile"><span data-i18n="navGold"></span><span class="text-slate-400" aria-hidden="true">→</span></a>
+                  <a href="#panel-roi" data-panel="roi" class="hub-tile"><span data-i18n="navRoi"></span><span class="text-slate-400" aria-hidden="true">→</span></a>
+                </div>
+              </section>
+              <section class="hub-category" aria-labelledby="hub-cat-hometravel">
+                <h2 id="hub-cat-hometravel" class="hub-category-title" data-i18n="catHomeTravel"></h2>
+                <div class="mt-4 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+                  <a href="#panel-fuel" data-panel="fuel" class="hub-tile"><span data-i18n="navFuel"></span><span class="text-slate-400" aria-hidden="true">→</span></a>
+                  <a href="#panel-electric" data-panel="electric" class="hub-tile"><span data-i18n="navElectric"></span><span class="text-slate-400" aria-hidden="true">→</span></a>
+                  <a href="#panel-temp" data-panel="temp" class="hub-tile"><span data-i18n="navTemp"></span><span class="text-slate-400" aria-hidden="true">→</span></a>
+                  <a href="#panel-pace" data-panel="pace" class="hub-tile"><span data-i18n="navPace"></span><span class="text-slate-400" aria-hidden="true">→</span></a>
+                  <a href="#panel-taxi" data-panel="taxi" class="hub-tile"><span data-i18n="navTaxi"></span><span class="text-slate-400" aria-hidden="true">→</span></a>
+                  <a href="#panel-download" data-panel="download" class="hub-tile"><span data-i18n="navDownload"></span><span class="text-slate-400" aria-hidden="true">→</span></a>
+                  <a href="#panel-water" data-panel="water" class="hub-tile"><span data-i18n="navWater"></span><span class="text-slate-400" aria-hidden="true">→</span></a>
+                </div>
+              </section>
+              <section class="hub-category" aria-labelledby="hub-cat-thai">
+                <h2 id="hub-cat-thai" class="hub-category-title" data-i18n="catThaiUnits"></h2>
+                <div class="mt-4 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+                  <a href="#panel-unit" data-panel="unit" class="hub-tile"><span data-i18n="navUnit"></span><span class="text-slate-400" aria-hidden="true">→</span></a>
+                  <a href="#panel-land" data-panel="land" class="hub-tile"><span data-i18n="navLand"></span><span class="text-slate-400" aria-hidden="true">→</span></a>
+                  <a href="#panel-days" data-panel="days" class="hub-tile"><span data-i18n="navDays"></span><span class="text-slate-400" aria-hidden="true">→</span></a>
+                </div>
+              </section>
+            </div>
+        </section>
+
+        <!-- Calculator -->
+        <section id="panel-calc" class="panel space-y-4" aria-labelledby="title-calc" hidden>
+          <h2 id="title-calc" class="font-display text-2xl font-bold text-rose-600 sm:text-[1.75rem]" data-i18n="calcTitle">เครื่องคิดเลขทั่วไป</h2>
+          <p class="text-sm leading-relaxed text-slate-600" data-i18n="calcDesc">บวก ลบ คูณ หาร · แสดงประวัติการคำนวณ</p>
+          <p class="rounded-md border border-slate-100 bg-slate-50/90 px-3 py-2.5 text-xs leading-relaxed text-slate-700 sm:text-sm" data-i18n="calcSeo"></p>
+          <div class="flex gap-3 rounded-lg border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-slate-800">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white" aria-hidden="true">i</span>
+            <p class="leading-relaxed" data-i18n="tipCalc"></p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <div class="grid gap-6 lg:grid-cols-[1fr_200px] lg:items-start">
+              <div class="space-y-3">
+                <div class="rounded-lg border border-slate-200 bg-slate-50 px-4 py-3">
+                  <div class="min-h-[1.25rem] text-right text-sm text-slate-500" id="calc-expression" aria-live="polite"></div>
+                  <div class="font-display mt-1 text-right text-2xl font-semibold tabular-nums text-slate-900 sm:text-3xl" id="calc-current">0</div>
+                </div>
+                <div class="grid grid-cols-4 gap-2" id="calc-keys">
+                  <button type="button" class="rounded-md border border-slate-200 bg-white py-3 text-sm font-medium text-slate-600 shadow-sm hover:bg-slate-50" data-action="clear" data-i18n="calcClear">ล้าง</button>
+                  <button type="button" class="rounded-md border border-slate-200 bg-white py-3 text-sm text-slate-600 shadow-sm hover:bg-slate-50" data-action="backspace">⌫</button>
+                  <button type="button" class="rounded-md border border-slate-200 bg-slate-100 py-3 text-sm font-medium text-slate-800 hover:bg-slate-200" data-action="percent">%</button>
+                  <button type="button" class="rounded-md border border-slate-200 bg-slate-100 py-3 text-sm font-semibold text-slate-800 hover:bg-slate-200" data-value="/">÷</button>
+                  <button type="button" class="rounded-md border border-slate-200 bg-white py-3 text-lg font-medium text-slate-900 shadow-sm hover:bg-slate-50" data-value="7">7</button>
+                  <button type="button" class="rounded-md border border-slate-200 bg-white py-3 text-lg font-medium text-slate-900 shadow-sm hover:bg-slate-50" data-value="8">8</button>
+                  <button type="button" class="rounded-md border border-slate-200 bg-white py-3 text-lg font-medium text-slate-900 shadow-sm hover:bg-slate-50" data-value="9">9</button>
+                  <button type="button" class="rounded-md border border-slate-200 bg-slate-100 py-3 text-lg font-semibold text-slate-800 hover:bg-slate-200" data-value="*">×</button>
+                  <button type="button" class="rounded-md border border-slate-200 bg-white py-3 text-lg font-medium text-slate-900 shadow-sm hover:bg-slate-50" data-value="4">4</button>
+                  <button type="button" class="rounded-md border border-slate-200 bg-white py-3 text-lg font-medium text-slate-900 shadow-sm hover:bg-slate-50" data-value="5">5</button>
+                  <button type="button" class="rounded-md border border-slate-200 bg-white py-3 text-lg font-medium text-slate-900 shadow-sm hover:bg-slate-50" data-value="6">6</button>
+                  <button type="button" class="rounded-md border border-slate-200 bg-slate-100 py-3 text-lg font-semibold text-slate-800 hover:bg-slate-200" data-value="-">−</button>
+                  <button type="button" class="rounded-md border border-slate-200 bg-white py-3 text-lg font-medium text-slate-900 shadow-sm hover:bg-slate-50" data-value="1">1</button>
+                  <button type="button" class="rounded-md border border-slate-200 bg-white py-3 text-lg font-medium text-slate-900 shadow-sm hover:bg-slate-50" data-value="2">2</button>
+                  <button type="button" class="rounded-md border border-slate-200 bg-white py-3 text-lg font-medium text-slate-900 shadow-sm hover:bg-slate-50" data-value="3">3</button>
+                  <button type="button" class="rounded-md border border-slate-200 bg-slate-100 py-3 text-lg font-semibold text-slate-800 hover:bg-slate-200" data-value="+">+</button>
+                  <button type="button" class="col-span-2 rounded-md border border-slate-200 bg-white py-3 text-lg font-medium text-slate-900 shadow-sm hover:bg-slate-50" data-value="0">0</button>
+                  <button type="button" class="rounded-md border border-slate-200 bg-white py-3 text-lg font-medium text-slate-900 shadow-sm hover:bg-slate-50" data-value=".">.</button>
+                  <button type="button" class="rounded-md bg-blue-600 py-3 text-lg font-semibold text-white shadow-sm hover:bg-blue-700" data-action="equals">=</button>
+                </div>
+              </div>
+              <ul class="max-h-64 overflow-y-auto rounded-lg border border-slate-200 bg-slate-50 p-3 text-xs text-slate-600 lg:max-h-80" id="calc-history" data-i18n-aria="calcHistoryAria"></ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- BMI -->
+        <section id="panel-bmi" class="panel space-y-4" aria-labelledby="title-bmi" hidden>
+          <h2 id="title-bmi" class="font-display text-2xl font-bold text-rose-600 sm:text-[1.75rem]" data-i18n="bmiTitle">ดัชนีมวลกาย (BMI)</h2>
+          <p class="text-sm leading-relaxed text-slate-600" data-i18n="bmiDesc">น้ำหนักเป็นกิโลกรัม ความสูงเป็นเซนติเมตร</p>
+          <p class="rounded-md border border-slate-100 bg-slate-50/90 px-3 py-2.5 text-xs leading-relaxed text-slate-700 sm:text-sm" data-i18n="bmiSeo"></p>
+          <div class="flex gap-3 rounded-lg border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-slate-800">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white" aria-hidden="true">i</span>
+            <p class="leading-relaxed" data-i18n="tipBmi"></p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <form class="mx-auto max-w-md space-y-4" id="form-bmi">
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="bmiWeight">น้ำหนัก (กก.)</span>
+                <input type="number" name="weight" min="1" max="500" step="0.1" data-i18n-placeholder="phWeight" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="bmiHeight">ความสูง (ซม.)</span>
+                <input type="number" name="height" min="50" max="300" step="0.1" data-i18n-placeholder="phHeight" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <button type="submit" class="w-full rounded-md bg-blue-600 py-3 text-sm font-semibold text-white hover:bg-blue-700" data-i18n="bmiSubmit">คำนวณ BMI</button>
+            </form>
+            <div class="mx-auto mt-5 max-w-md rounded-lg border border-blue-100 bg-blue-50/80 p-4" id="bmi-result" hidden>
+              <p class="font-display text-xl font-semibold text-blue-800" id="bmi-value"></p>
+              <p class="mt-2 font-medium text-slate-900" id="bmi-category"></p>
+              <p class="mt-2 text-sm leading-relaxed text-slate-600" id="bmi-hint"></p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Height -->
+        <section id="panel-height" class="panel space-y-4" aria-labelledby="title-height" hidden>
+          <h2 id="title-height" class="font-display text-2xl font-bold text-rose-600 sm:text-[1.75rem]" data-i18n="heightTitle">แปลงความสูง</h2>
+          <p class="text-sm leading-relaxed text-slate-600" data-i18n="heightDesc">เซนติเมตร ↔ ฟุตและนิ้ว</p>
+          <p class="rounded-md border border-slate-100 bg-slate-50/90 px-3 py-2.5 text-xs leading-relaxed text-slate-700 sm:text-sm" data-i18n="heightSeo"></p>
+          <div class="flex gap-3 rounded-lg border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-slate-800">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white" aria-hidden="true">i</span>
+            <p class="leading-relaxed" data-i18n="tipHeight"></p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <div class="grid gap-4 md:grid-cols-2">
+              <div>
+                <h3 class="mb-3 text-sm font-semibold text-slate-800" data-i18n="heightFromCm">จากเซนติเมตร</h3>
+                <label class="block">
+                  <span class="mb-1.5 block text-sm text-slate-600" data-i18n="heightCm">ความสูง (ซม.)</span>
+                  <input type="number" id="h-cm" min="1" max="300" step="0.1" placeholder="170" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+                </label>
+              </div>
+              <div>
+                <h3 class="mb-3 text-sm font-semibold text-slate-800" data-i18n="heightFromFt">จากฟุตและนิ้ว</h3>
+                <div class="grid grid-cols-2 gap-3">
+                  <label class="block">
+                    <span class="mb-1.5 block text-sm text-slate-600" data-i18n="heightFt">ฟุต</span>
+                    <input type="number" id="h-ft" min="0" max="10" step="1" placeholder="5" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+                  </label>
+                  <label class="block">
+                    <span class="mb-1.5 block text-sm text-slate-600" data-i18n="heightIn">นิ้ว</span>
+                    <input type="number" id="h-in" min="0" max="11" step="0.1" placeholder="7" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+                  </label>
+                </div>
+              </div>
+            </div>
+            <div class="mt-5 space-y-1 rounded-lg border border-dashed border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-700" id="height-result">
+              <p id="height-out-cm"></p>
+              <p class="text-slate-600" id="height-out-ft"></p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Age -->
+        <section id="panel-age" class="panel space-y-4" aria-labelledby="title-age" hidden>
+          <h2 id="title-age" class="font-display text-2xl font-bold text-rose-600 sm:text-[1.75rem]" data-i18n="ageTitle">คำนวณอายุ</h2>
+          <p class="text-sm leading-relaxed text-slate-600" data-i18n="ageDesc">ระบุวันเกิดเพื่อดูอายุครบปี เดือน และวัน</p>
+          <p class="rounded-md border border-slate-100 bg-slate-50/90 px-3 py-2.5 text-xs leading-relaxed text-slate-700 sm:text-sm" data-i18n="ageSeo"></p>
+          <div class="flex gap-3 rounded-lg border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-slate-800">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white" aria-hidden="true">i</span>
+            <p class="leading-relaxed" data-i18n="tipAge"></p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <form class="mx-auto max-w-md space-y-4" id="form-age">
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="ageBirth">วันเกิด</span>
+                <input type="date" name="birth" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="ageRef">วันที่อ้างอิง (เว้นว่าง = วันนี้)</span>
+                <input type="date" name="ref" id="age-ref" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <button type="submit" class="w-full rounded-md bg-blue-600 py-3 text-sm font-semibold text-white hover:bg-blue-700" data-i18n="ageSubmit">คำนวณอายุ</button>
+            </form>
+            <div class="mx-auto mt-5 max-w-md rounded-lg border border-slate-200 bg-slate-50 p-4" id="age-result" hidden>
+              <p class="font-display text-lg font-semibold text-slate-900" id="age-main"></p>
+              <p class="mt-1 text-sm text-slate-600" id="age-detail"></p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Percent -->
+        <section id="panel-percent" class="panel space-y-4" aria-labelledby="title-percent" hidden>
+          <h2 id="title-percent" class="font-display text-2xl font-bold text-rose-600 sm:text-[1.75rem]" data-i18n="percentTitle">คำนวณเปอร์เซ็นต์</h2>
+          <p class="text-sm leading-relaxed text-slate-600" data-i18n="percentDesc">ส่วนลด ภาษี หรือเปอร์เซ็นต์ของจำนวนใด ๆ</p>
+          <p class="rounded-md border border-slate-100 bg-slate-50/90 px-3 py-2.5 text-xs leading-relaxed text-slate-700 sm:text-sm" data-i18n="percentSeo"></p>
+          <div class="flex gap-3 rounded-lg border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-slate-800">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white" aria-hidden="true">i</span>
+            <p class="leading-relaxed" data-i18n="tipPercent"></p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <form class="mx-auto max-w-md space-y-4" id="form-percent">
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="percentBase">จำนวนฐาน</span>
+                <input type="number" name="base" step="any" placeholder="1000" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="percentRate">เปอร์เซ็นต์ (%)</span>
+                <input type="number" name="rate" step="any" placeholder="7" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <div class="space-y-2 rounded-md border border-slate-200 bg-slate-50 p-4">
+                <label class="flex cursor-pointer gap-2 text-sm text-slate-800">
+                  <input type="radio" name="pmode" value="of" checked class="mt-0.5 text-blue-600" />
+                  <span data-i18n="percentModeOf">เท่าไรของจำนวนฐาน (เช่น VAT)</span>
+                </label>
+                <label class="flex cursor-pointer gap-2 text-sm text-slate-800">
+                  <input type="radio" name="pmode" value="increase" class="mt-0.5 text-blue-600" />
+                  <span data-i18n="percentModeInc">เพิ่มจากฐาน</span>
+                </label>
+                <label class="flex cursor-pointer gap-2 text-sm text-slate-800">
+                  <input type="radio" name="pmode" value="decrease" class="mt-0.5 text-blue-600" />
+                  <span data-i18n="percentModeDec">ลดจากฐาน (ส่วนลด)</span>
+                </label>
+              </div>
+              <button type="submit" class="w-full rounded-md bg-blue-600 py-3 text-sm font-semibold text-white hover:bg-blue-700" data-i18n="percentSubmit">คำนวณ</button>
+            </form>
+            <div class="mx-auto mt-5 max-w-md rounded-lg border border-slate-200 bg-slate-50 p-4" id="percent-result" hidden>
+              <p class="font-display text-lg font-semibold text-slate-900" id="percent-main"></p>
+              <p class="mt-1 text-sm text-slate-600" id="percent-sub"></p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Currency -->
+        <section id="panel-currency" class="panel space-y-4" aria-labelledby="title-currency" hidden>
+          <h2 id="title-currency" class="font-display text-2xl font-bold text-rose-600 sm:text-[1.75rem]" data-i18n="currencyTitle">เงินบาทไทย</h2>
+          <p class="text-sm leading-relaxed text-slate-600" data-i18n="currencyDesc">แยกธนบัตรและเหรียญ</p>
+          <p class="rounded-md border border-slate-100 bg-slate-50/90 px-3 py-2.5 text-xs leading-relaxed text-slate-700 sm:text-sm" data-i18n="currencySeo"></p>
+          <div class="flex gap-3 rounded-lg border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-slate-800">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white" aria-hidden="true">i</span>
+            <p class="leading-relaxed" data-i18n="tipCurrency"></p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <div class="grid gap-6 md:grid-cols-2">
+              <div>
+                <h3 class="mb-3 text-sm font-semibold text-slate-800" data-i18n="currencySub1">แยกธนบัตร/เหรียญ</h3>
+                <label class="block">
+                  <span class="mb-1.5 block text-sm text-slate-600" data-i18n="currencyAmount">จำนวนเงิน (บาท)</span>
+                  <input type="number" id="thb-amount" min="0" step="0.01" placeholder="1234.56" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+                </label>
+                <button type="button" class="mt-3 w-full rounded-md border border-blue-200 bg-blue-50 py-2.5 text-sm font-semibold text-blue-800 hover:bg-blue-100" id="thb-breakdown-btn" data-i18n="currencyBreakdown">แยกย่อย</button>
+                <ul class="mt-3" id="thb-breakdown"></ul>
+              </div>
+              <div>
+                <h3 class="mb-3 text-sm font-semibold text-slate-800" data-i18n="currencySub2">บวกยอดหลายรายการ</h3>
+                <label class="block">
+                  <span class="mb-1.5 block text-sm text-slate-600" data-i18n="currencySumLabel">เช่น 100+50.25+20</span>
+                  <input type="text" id="thb-sum" placeholder="100+50.25+20" inputmode="decimal" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+                </label>
+                <button type="button" class="mt-3 w-full rounded-md border border-blue-200 bg-blue-50 py-2.5 text-sm font-semibold text-blue-800 hover:bg-blue-100" id="thb-sum-btn" data-i18n="currencySumBtn">รวมยอด</button>
+                <p class="mt-3 font-display text-lg font-semibold text-blue-800" id="thb-sum-out"></p>
+              </div>
+            </div>
+            <p class="mt-4 text-center text-xs text-slate-500" data-i18n="currencyFine">อัตราแลกเปลี่ยนจริงขึ้นกับธนาคาร</p>
+          </div>
+        </section>
+
+        <!-- Thai units -->
+        <section id="panel-unit" class="panel space-y-4" aria-labelledby="title-unit" hidden>
+          <h2 id="title-unit" class="font-display text-2xl font-bold text-rose-600 sm:text-[1.75rem]" data-i18n="unitTitle">หน่วยไทยโบราณ (น้ำหนัก)</h2>
+          <p class="text-sm leading-relaxed text-slate-600" data-i18n="unitDesc">1 บาท (หน่วยน้ำหนัก) = 15.244 กรัม</p>
+          <p class="rounded-md border border-slate-100 bg-slate-50/90 px-3 py-2.5 text-xs leading-relaxed text-slate-700 sm:text-sm" data-i18n="unitSeo"></p>
+          <div class="flex gap-3 rounded-lg border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-slate-800">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white" aria-hidden="true">i</span>
+            <p class="leading-relaxed" data-i18n="tipUnit"></p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <form class="mx-auto max-w-md space-y-4" id="form-thai-weight">
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="unitGrams">น้ำหนัก (กรัม สากล)</span>
+                <input type="number" name="grams" min="0" step="any" placeholder="152.44" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <button type="submit" class="w-full rounded-md bg-blue-600 py-3 text-sm font-semibold text-white hover:bg-blue-700" data-i18n="unitSubmit">แปลงเป็นหน่วยไทย</button>
+            </form>
+            <div class="mt-5 overflow-x-auto rounded-lg border border-slate-200" id="thai-unit-result" hidden>
+              <table class="w-full min-w-[280px] text-left text-sm">
+                <thead class="border-b border-slate-200 bg-slate-50 text-xs font-semibold uppercase text-slate-600">
+                  <tr>
+                    <th class="px-4 py-2.5" data-i18n="unitColUnit">หน่วย</th>
+                    <th class="px-4 py-2.5" data-i18n="unitColVal">ค่า</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100 bg-white text-slate-800" id="thai-unit-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- VAT 7% -->
+        <section id="panel-vat" class="panel space-y-4" aria-labelledby="title-vat" hidden>
+          <h2 id="title-vat" class="font-display text-2xl font-bold text-rose-600 sm:text-[1.75rem]" data-i18n="vatTitle">ภาษีมูลค่าเพิ่ม (VAT 7%)</h2>
+          <p class="text-sm leading-relaxed text-slate-600" data-i18n="vatDesc">คำนวณจากยอดก่อนภาษีหรือยอดรวมภาษีแล้ว</p>
+          <p class="rounded-md border border-slate-100 bg-slate-50/90 px-3 py-2.5 text-xs leading-relaxed text-slate-700 sm:text-sm" data-i18n="vatSeo"></p>
+          <div class="flex gap-3 rounded-lg border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-slate-800">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white" aria-hidden="true">i</span>
+            <p class="leading-relaxed" data-i18n="tipVat"></p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <form class="mx-auto max-w-md space-y-4" id="form-vat">
+              <div class="space-y-2 rounded-md border border-slate-200 bg-slate-50 p-4">
+                <label class="flex cursor-pointer gap-2 text-sm text-slate-800">
+                  <input type="radio" name="vatmode" value="excl" checked class="mt-0.5 text-blue-600" />
+                  <span data-i18n="vatModeExcl">ราคายังไม่รวม VAT</span>
+                </label>
+                <label class="flex cursor-pointer gap-2 text-sm text-slate-800">
+                  <input type="radio" name="vatmode" value="incl" class="mt-0.5 text-blue-600" />
+                  <span data-i18n="vatModeIncl">ราคารวม VAT แล้ว</span>
+                </label>
+              </div>
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="vatAmountLabel">จำนวนเงิน (บาท)</span>
+                <input type="number" name="vatamount" min="0" step="0.01" required placeholder="1000" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <button type="submit" class="w-full rounded-md bg-blue-600 py-3 text-sm font-semibold text-white hover:bg-blue-700" data-i18n="vatSubmit">คำนวณ VAT</button>
+            </form>
+            <div class="mx-auto mt-5 max-w-md space-y-2 rounded-lg border border-slate-200 bg-slate-50 p-4 text-sm" id="vat-result" hidden>
+              <p class="font-medium text-slate-900" id="vat-line-net"></p>
+              <p class="text-slate-800" id="vat-line-vat"></p>
+              <p class="font-semibold text-blue-800" id="vat-line-gross"></p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Tip -->
+        <section id="panel-tip" class="panel space-y-4" aria-labelledby="title-tip" hidden>
+          <h2 id="title-tip" class="font-display text-2xl font-bold text-rose-600 sm:text-[1.75rem]" data-i18n="tipTitle">คำนวณทิป</h2>
+          <p class="text-sm leading-relaxed text-slate-600" data-i18n="tipDesc">จากยอดบิลและเปอร์เซ็นต์</p>
+          <p class="rounded-md border border-slate-100 bg-slate-50/90 px-3 py-2.5 text-xs leading-relaxed text-slate-700 sm:text-sm" data-i18n="tipSeo"></p>
+          <div class="flex gap-3 rounded-lg border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-slate-800">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white" aria-hidden="true">i</span>
+            <p class="leading-relaxed" data-i18n="tipTip"></p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <form class="mx-auto max-w-md space-y-4" id="form-tip">
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="tipBill">ยอดบิล (บาท)</span>
+                <input type="number" name="tipbill" min="0" step="0.01" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="tipPercentLabel">ทิป (%)</span>
+                <input type="number" name="tiprate" min="0" step="0.1" value="10" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <button type="submit" class="w-full rounded-md bg-blue-600 py-3 text-sm font-semibold text-white hover:bg-blue-700" data-i18n="tipSubmit">คำนวณ</button>
+            </form>
+            <div class="mx-auto mt-5 max-w-md space-y-2 rounded-lg border border-slate-200 bg-slate-50 p-4" id="tip-result" hidden>
+              <p class="text-slate-800" id="tip-line-tip"></p>
+              <p class="font-semibold text-blue-800" id="tip-line-total"></p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Loan -->
+        <section id="panel-loan" class="panel space-y-4" aria-labelledby="title-loan" hidden>
+          <h2 id="title-loan" class="font-display text-2xl font-bold text-rose-600 sm:text-[1.75rem]" data-i18n="loanTitle">ผ่อนสินเชื่อ</h2>
+          <p class="text-sm leading-relaxed text-slate-600" data-i18n="loanDesc">เงินต้น ดอกเบี้ย งวด</p>
+          <p class="rounded-md border border-slate-100 bg-slate-50/90 px-3 py-2.5 text-xs leading-relaxed text-slate-700 sm:text-sm" data-i18n="loanSeo"></p>
+          <div class="flex gap-3 rounded-lg border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-slate-800">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white" aria-hidden="true">i</span>
+            <p class="leading-relaxed" data-i18n="tipLoan"></p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <form class="mx-auto max-w-md space-y-4" id="form-loan">
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="loanPrincipal">เงินต้น (บาท)</span>
+                <input type="number" name="loanp" min="0" step="1" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="loanRate">ดอกเบี้ยต่อปี (%)</span>
+                <input type="number" name="loanr" min="0" step="0.01" value="5.5" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="loanMonths">ระยะ (เดือน)</span>
+                <input type="number" name="loann" min="1" step="1" value="36" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <button type="submit" class="w-full rounded-md bg-blue-600 py-3 text-sm font-semibold text-white hover:bg-blue-700" data-i18n="loanSubmit">คำนวณงวดละ</button>
+            </form>
+            <div class="mx-auto mt-5 max-w-md space-y-2 rounded-lg border border-slate-200 bg-slate-50 p-4 text-sm" id="loan-result" hidden>
+              <p class="font-semibold text-blue-800" id="loan-line-monthly"></p>
+              <p class="text-slate-800" id="loan-line-total"></p>
+              <p class="text-slate-600" id="loan-line-interest"></p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Temperature -->
+        <section id="panel-temp" class="panel space-y-4" aria-labelledby="title-temp" hidden>
+          <h2 id="title-temp" class="font-display text-2xl font-bold text-rose-600 sm:text-[1.75rem]" data-i18n="tempTitle">แปลงองศา</h2>
+          <p class="text-sm leading-relaxed text-slate-600" data-i18n="tempDesc">°C / °F</p>
+          <p class="rounded-md border border-slate-100 bg-slate-50/90 px-3 py-2.5 text-xs leading-relaxed text-slate-700 sm:text-sm" data-i18n="tempSeo"></p>
+          <div class="flex gap-3 rounded-lg border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-slate-800">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white" aria-hidden="true">i</span>
+            <p class="leading-relaxed" data-i18n="tipTemp"></p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <div class="mx-auto grid max-w-md gap-4 sm:grid-cols-2">
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="tempC">เซลเซียส (°C)</span>
+                <input type="number" id="temp-c" step="any" placeholder="25" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="tempF">ฟาเรนไฮต์ (°F)</span>
+                <input type="number" id="temp-f" step="any" placeholder="77" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+            </div>
+          </div>
+        </section>
+
+        <!-- Fuel cost -->
+        <section id="panel-fuel" class="panel space-y-4" aria-labelledby="title-fuel" hidden>
+          <h2 id="title-fuel" class="font-display text-2xl font-bold text-rose-600 sm:text-[1.75rem]" data-i18n="fuelTitle">ค่าน้ำมันเดินทาง</h2>
+          <p class="text-sm leading-relaxed text-slate-600" data-i18n="fuelDesc"></p>
+          <p class="rounded-md border border-slate-100 bg-slate-50/90 px-3 py-2.5 text-xs leading-relaxed text-slate-700 sm:text-sm" data-i18n="fuelSeo"></p>
+          <div class="flex gap-3 rounded-lg border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-slate-800">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white" aria-hidden="true">i</span>
+            <p class="leading-relaxed" data-i18n="tipFuel"></p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <form class="mx-auto max-w-md space-y-4" id="form-fuel">
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="fuelKm">ระยะทาง (กม.)</span>
+                <input type="number" name="fuelkm" min="0" step="0.1" required placeholder="320" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="fuelLper100">อัตราสิ้นเปลือง (ลิตร/100 กม.)</span>
+                <input type="number" name="fuell100" min="0" step="0.1" required placeholder="6.5" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="fuelPriceL">ราคาน้ำมันต่อลิตร (บาท)</span>
+                <input type="number" name="fuelprice" min="0" step="0.01" required placeholder="35.5" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <button type="submit" class="w-full rounded-md bg-blue-600 py-3 text-sm font-semibold text-white hover:bg-blue-700" data-i18n="fuelSubmit">คำนวณ</button>
+            </form>
+            <div class="mx-auto mt-5 max-w-md space-y-2 rounded-lg border border-slate-200 bg-slate-50 p-4 text-sm" id="fuel-result" hidden>
+              <p class="text-slate-800" id="fuel-line-liters"></p>
+              <p class="font-semibold text-blue-800" id="fuel-line-cost"></p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Thai land area -->
+        <section id="panel-land" class="panel space-y-4" aria-labelledby="title-land" hidden>
+          <h2 id="title-land" class="font-display text-2xl font-bold text-rose-600 sm:text-[1.75rem]" data-i18n="landTitle">ที่ดิน: ไร่ งาน ตร.วา</h2>
+          <p class="text-sm leading-relaxed text-slate-600" data-i18n="landDesc"></p>
+          <p class="rounded-md border border-slate-100 bg-slate-50/90 px-3 py-2.5 text-xs leading-relaxed text-slate-700 sm:text-sm" data-i18n="landSeo"></p>
+          <div class="flex gap-3 rounded-lg border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-slate-800">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white" aria-hidden="true">i</span>
+            <p class="leading-relaxed" data-i18n="tipLand"></p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <div class="mx-auto max-w-lg space-y-6">
+              <div>
+                <label class="block">
+                  <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="landM2">พื้นที่ (ตร.ม.)</span>
+                  <input type="number" id="land-m2" min="0" step="any" placeholder="800" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+                </label>
+                <p class="mt-2 text-sm text-slate-700" id="land-out-thai"></p>
+              </div>
+              <div class="border-t border-slate-100 pt-6">
+                <p class="mb-3 text-sm font-semibold text-slate-800" data-i18n="landFromThai">จาก ไร่ · งาน · ตร.วา</p>
+                <div class="grid gap-3 sm:grid-cols-3">
+                  <label class="block">
+                    <span class="mb-1 block text-xs text-slate-600" data-i18n="landRai">ไร่</span>
+                    <input type="number" id="land-rai" min="0" step="1" placeholder="0" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+                  </label>
+                  <label class="block">
+                    <span class="mb-1 block text-xs text-slate-600" data-i18n="landNgan">งาน</span>
+                    <input type="number" id="land-ngan" min="0" max="3" step="1" placeholder="0" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+                  </label>
+                  <label class="block">
+                    <span class="mb-1 block text-xs text-slate-600" data-i18n="landWah">ตร.วา</span>
+                    <input type="number" id="land-wah" min="0" step="any" placeholder="0" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+                  </label>
+                </div>
+                <p class="mt-2 text-sm text-slate-700" id="land-out-m2"></p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Split bill -->
+        <section id="panel-split" class="panel space-y-4" aria-labelledby="title-split" hidden>
+          <h2 id="title-split" class="font-display text-2xl font-bold text-rose-600 sm:text-[1.75rem]" data-i18n="splitTitle">หารบิล</h2>
+          <p class="text-sm leading-relaxed text-slate-600" data-i18n="splitDesc"></p>
+          <p class="rounded-md border border-slate-100 bg-slate-50/90 px-3 py-2.5 text-xs leading-relaxed text-slate-700 sm:text-sm" data-i18n="splitSeo"></p>
+          <div class="flex gap-3 rounded-lg border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-slate-800">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white" aria-hidden="true">i</span>
+            <p class="leading-relaxed" data-i18n="tipSplit"></p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <form class="mx-auto max-w-md space-y-4" id="form-split">
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="splitBill">ยอดรวม (บาท)</span>
+                <input type="number" name="splitbill" min="0" step="0.01" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="splitPeople">จำนวนคน</span>
+                <input type="number" name="splitn" min="1" step="1" value="2" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="splitServiceLabel">Service charge (%) — optional</span>
+                <input type="number" name="splitsvc" min="0" step="0.1" value="0" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <button type="submit" class="w-full rounded-md bg-blue-600 py-3 text-sm font-semibold text-white hover:bg-blue-700" data-i18n="splitSubmit">คำนวณต่อคน</button>
+            </form>
+            <div class="mx-auto mt-5 max-w-md space-y-2 rounded-lg border border-slate-200 bg-slate-50 p-4 text-sm" id="split-result" hidden>
+              <p class="font-semibold text-blue-800" id="split-line-each"></p>
+              <p class="text-slate-600" id="split-line-total"></p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Discount -->
+        <section id="panel-discount" class="panel space-y-4" aria-labelledby="title-discount" hidden>
+          <h2 id="title-discount" class="font-display text-2xl font-bold text-rose-600 sm:text-[1.75rem]" data-i18n="discountTitle">ส่วนลด</h2>
+          <p class="text-sm leading-relaxed text-slate-600" data-i18n="discountDesc"></p>
+          <p class="rounded-md border border-slate-100 bg-slate-50/90 px-3 py-2.5 text-xs leading-relaxed text-slate-700 sm:text-sm" data-i18n="discountSeo"></p>
+          <div class="flex gap-3 rounded-lg border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-slate-800">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white" aria-hidden="true">i</span>
+            <p class="leading-relaxed" data-i18n="tipDiscount"></p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <form class="mx-auto max-w-md space-y-4" id="form-discount">
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="discountPrice">ราคาเต็ม (บาท)</span>
+                <input type="number" name="dprice" min="0" step="0.01" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="discountPct">ส่วนลด (%)</span>
+                <input type="number" name="dpct" min="0" max="100" step="0.1" required placeholder="15" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <button type="submit" class="w-full rounded-md bg-blue-600 py-3 text-sm font-semibold text-white hover:bg-blue-700" data-i18n="discountSubmit">คำนวณราคาหลังลด</button>
+            </form>
+            <div class="mx-auto mt-5 max-w-md space-y-2 rounded-lg border border-slate-200 bg-slate-50 p-4 text-sm" id="discount-result" hidden>
+              <p class="font-semibold text-blue-800" id="discount-line-pay"></p>
+              <p class="text-slate-600" id="discount-line-saved"></p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Gold value (Thai baht weight) -->
+        <section id="panel-gold" class="panel space-y-4" aria-labelledby="title-gold" hidden>
+          <h2 id="title-gold" class="font-display text-2xl font-bold text-rose-600 sm:text-[1.75rem]" data-i18n="goldTitle"></h2>
+          <p class="text-sm leading-relaxed text-slate-600" data-i18n="goldDesc"></p>
+          <p class="rounded-md border border-slate-100 bg-slate-50/90 px-3 py-2.5 text-xs leading-relaxed text-slate-700 sm:text-sm" data-i18n="goldSeo"></p>
+          <div class="flex gap-3 rounded-lg border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-slate-800">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white" aria-hidden="true">i</span>
+            <p class="leading-relaxed" data-i18n="tipGold"></p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <form class="mx-auto max-w-md space-y-4" id="form-gold">
+              <fieldset class="space-y-2">
+                <legend class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="goldMode"></legend>
+                <label class="flex cursor-pointer items-center gap-2 text-sm text-slate-700">
+                  <input type="radio" name="goldmode" value="baht" checked class="size-4 border-slate-300 text-blue-600" />
+                  <span data-i18n="goldModeBaht"></span>
+                </label>
+                <label class="flex cursor-pointer items-center gap-2 text-sm text-slate-700">
+                  <input type="radio" name="goldmode" value="g" class="size-4 border-slate-300 text-blue-600" />
+                  <span data-i18n="goldModeGram"></span>
+                </label>
+              </fieldset>
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="goldWeight"></span>
+                <input type="number" name="goldw" min="0" step="0.001" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="goldPriceBaht"></span>
+                <input type="number" name="goldprice" min="0" step="0.01" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <button type="submit" class="w-full rounded-md bg-blue-600 py-3 text-sm font-semibold text-white hover:bg-blue-700" data-i18n="goldSubmit"></button>
+            </form>
+            <div class="mx-auto mt-5 max-w-md space-y-2 rounded-lg border border-slate-200 bg-slate-50 p-4 text-sm" id="gold-result" hidden>
+              <p class="font-semibold text-blue-800" id="gold-line-total"></p>
+              <p class="text-slate-600" id="gold-line-baht"></p>
+              <p class="text-slate-600" id="gold-line-gram"></p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Electric rough estimate -->
+        <section id="panel-electric" class="panel space-y-4" aria-labelledby="title-electric" hidden>
+          <h2 id="title-electric" class="font-display text-2xl font-bold text-rose-600 sm:text-[1.75rem]" data-i18n="electricTitle"></h2>
+          <p class="text-sm leading-relaxed text-slate-600" data-i18n="electricDesc"></p>
+          <p class="rounded-md border border-slate-100 bg-slate-50/90 px-3 py-2.5 text-xs leading-relaxed text-slate-700 sm:text-sm" data-i18n="electricSeo"></p>
+          <div class="flex gap-3 rounded-lg border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-slate-800">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white" aria-hidden="true">i</span>
+            <p class="leading-relaxed" data-i18n="tipElectric"></p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <form class="mx-auto max-w-md space-y-4" id="form-electric">
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="electricKwh"></span>
+                <input type="number" name="elkwh" min="0" step="0.01" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="electricRate"></span>
+                <input type="number" name="elrate" min="0" step="0.0001" value="4.5" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="electricFixed"></span>
+                <input type="number" name="elfixed" min="0" step="0.01" value="0" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <button type="submit" class="w-full rounded-md bg-blue-600 py-3 text-sm font-semibold text-white hover:bg-blue-700" data-i18n="electricSubmit"></button>
+            </form>
+            <div class="mx-auto mt-5 max-w-md space-y-2 rounded-lg border border-slate-200 bg-slate-50 p-4 text-sm" id="electric-result" hidden>
+              <p class="font-semibold text-blue-800" id="electric-line-energy"></p>
+              <p class="text-slate-600" id="electric-line-total"></p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Pace / speed -->
+        <section id="panel-pace" class="panel space-y-4" aria-labelledby="title-pace" hidden>
+          <h2 id="title-pace" class="font-display text-2xl font-bold text-rose-600 sm:text-[1.75rem]" data-i18n="paceTitle"></h2>
+          <p class="text-sm leading-relaxed text-slate-600" data-i18n="paceDesc"></p>
+          <p class="rounded-md border border-slate-100 bg-slate-50/90 px-3 py-2.5 text-xs leading-relaxed text-slate-700 sm:text-sm" data-i18n="paceSeo"></p>
+          <div class="flex gap-3 rounded-lg border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-slate-800">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white" aria-hidden="true">i</span>
+            <p class="leading-relaxed" data-i18n="tipPace"></p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <form class="mx-auto max-w-md space-y-4" id="form-pace">
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="paceKm"></span>
+                <input type="number" name="pacekm" min="0" step="0.001" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <div class="grid grid-cols-2 gap-3">
+                <label class="block">
+                  <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="paceMin"></span>
+                  <input type="number" name="pacemin" min="0" step="1" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+                </label>
+                <label class="block">
+                  <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="paceSec"></span>
+                  <input type="number" name="pacesec" min="0" max="59" step="1" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+                </label>
+              </div>
+              <button type="submit" class="w-full rounded-md bg-blue-600 py-3 text-sm font-semibold text-white hover:bg-blue-700" data-i18n="paceSubmit"></button>
+            </form>
+            <div class="mx-auto mt-5 max-w-md space-y-2 rounded-lg border border-slate-200 bg-slate-50 p-4 text-sm" id="pace-result" hidden>
+              <p class="font-semibold text-blue-800" id="pace-line-pace"></p>
+              <p class="text-slate-600" id="pace-line-kmh"></p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Compound interest -->
+        <section id="panel-compound" class="panel space-y-4" aria-labelledby="title-compound" hidden>
+          <h2 id="title-compound" class="font-display text-2xl font-bold text-rose-600 sm:text-[1.75rem]" data-i18n="compoundTitle"></h2>
+          <p class="text-sm leading-relaxed text-slate-600" data-i18n="compoundDesc"></p>
+          <p class="rounded-md border border-slate-100 bg-slate-50/90 px-3 py-2.5 text-xs leading-relaxed text-slate-700 sm:text-sm" data-i18n="compoundSeo"></p>
+          <div class="flex gap-3 rounded-lg border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-slate-800">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white" aria-hidden="true">i</span>
+            <p class="leading-relaxed" data-i18n="tipCompound"></p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <form class="mx-auto max-w-md space-y-4" id="form-compound">
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="compoundPrincipal"></span>
+                <input type="number" name="cprincipal" min="0" step="0.01" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="compoundApr"></span>
+                <input type="number" name="capr" min="0" step="0.01" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="compoundYears"></span>
+                <input type="number" name="cyears" min="0" step="0.01" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="compoundNper"></span>
+                <input type="number" name="cnper" min="1" step="1" value="12" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <button type="submit" class="w-full rounded-md bg-blue-600 py-3 text-sm font-semibold text-white hover:bg-blue-700" data-i18n="compoundSubmit"></button>
+            </form>
+            <div class="mx-auto mt-5 max-w-md space-y-2 rounded-lg border border-slate-200 bg-slate-50 p-4 text-sm" id="compound-result" hidden>
+              <p class="font-semibold text-blue-800" id="compound-line-fv"></p>
+              <p class="text-slate-600" id="compound-line-gain"></p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Days between dates -->
+        <section id="panel-days" class="panel space-y-4" aria-labelledby="title-days" hidden>
+          <h2 id="title-days" class="font-display text-2xl font-bold text-rose-600 sm:text-[1.75rem]" data-i18n="daysTitle"></h2>
+          <p class="text-sm leading-relaxed text-slate-600" data-i18n="daysDesc"></p>
+          <p class="rounded-md border border-slate-100 bg-slate-50/90 px-3 py-2.5 text-xs leading-relaxed text-slate-700 sm:text-sm" data-i18n="daysSeo"></p>
+          <div class="flex gap-3 rounded-lg border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-slate-800">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white" aria-hidden="true">i</span>
+            <p class="leading-relaxed" data-i18n="tipDays"></p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <form class="mx-auto max-w-md space-y-4" id="form-days">
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="daysA"></span>
+                <input type="date" name="daya" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="daysB"></span>
+                <input type="date" name="dayb" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <button type="submit" class="w-full rounded-md bg-blue-600 py-3 text-sm font-semibold text-white hover:bg-blue-700" data-i18n="daysSubmit"></button>
+            </form>
+            <div class="mx-auto mt-5 max-w-md space-y-2 rounded-lg border border-slate-200 bg-slate-50 p-4 text-sm" id="days-result" hidden>
+              <p class="font-semibold text-blue-800" id="days-line-count"></p>
+              <p class="text-slate-600" id="days-line-inclusive"></p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ROI -->
+        <section id="panel-roi" class="panel space-y-4" aria-labelledby="title-roi" hidden>
+          <h2 id="title-roi" class="font-display text-2xl font-bold text-rose-600 sm:text-[1.75rem]" data-i18n="roiTitle"></h2>
+          <p class="text-sm leading-relaxed text-slate-600" data-i18n="roiDesc"></p>
+          <p class="rounded-md border border-slate-100 bg-slate-50/90 px-3 py-2.5 text-xs leading-relaxed text-slate-700 sm:text-sm" data-i18n="roiSeo"></p>
+          <div class="flex gap-3 rounded-lg border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-slate-800">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white" aria-hidden="true">i</span>
+            <p class="leading-relaxed" data-i18n="tipRoi"></p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <form class="mx-auto max-w-md space-y-4" id="form-roi">
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="roiInvest"></span>
+                <input type="number" name="roinv" min="0" step="0.01" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="roiFinal"></span>
+                <input type="number" name="roifin" min="0" step="0.01" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <button type="submit" class="w-full rounded-md bg-blue-600 py-3 text-sm font-semibold text-white hover:bg-blue-700" data-i18n="roiSubmit"></button>
+            </form>
+            <div class="mx-auto mt-5 max-w-md space-y-2 rounded-lg border border-slate-200 bg-slate-50 p-4 text-sm" id="roi-result" hidden>
+              <p class="font-semibold text-blue-800" id="roi-line-pct"></p>
+              <p class="text-slate-600" id="roi-line-gain"></p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Reading time -->
+        <section id="panel-read" class="panel space-y-4" aria-labelledby="title-read" hidden>
+          <h2 id="title-read" class="font-display text-2xl font-bold text-rose-600 sm:text-[1.75rem]" data-i18n="readTitle"></h2>
+          <p class="text-sm leading-relaxed text-slate-600" data-i18n="readDesc"></p>
+          <p class="rounded-md border border-slate-100 bg-slate-50/90 px-3 py-2.5 text-xs leading-relaxed text-slate-700 sm:text-sm" data-i18n="readSeo"></p>
+          <div class="flex gap-3 rounded-lg border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-slate-800">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white" aria-hidden="true">i</span>
+            <p class="leading-relaxed" data-i18n="tipRead"></p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <form class="mx-auto max-w-md space-y-4" id="form-read">
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="readWords"></span>
+                <input type="number" name="readw" min="1" step="1" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="readWpm"></span>
+                <input type="number" name="readwpm" min="1" step="1" value="200" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <button type="submit" class="w-full rounded-md bg-blue-600 py-3 text-sm font-semibold text-white hover:bg-blue-700" data-i18n="readSubmit"></button>
+            </form>
+            <div class="mx-auto mt-5 max-w-md rounded-lg border border-slate-200 bg-slate-50 p-4 text-sm font-semibold text-blue-800" id="read-result" hidden>
+              <p id="read-line"></p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Taxi fare -->
+        <section id="panel-taxi" class="panel space-y-4" aria-labelledby="title-taxi" hidden>
+          <h2 id="title-taxi" class="font-display text-2xl font-bold text-rose-600 sm:text-[1.75rem]" data-i18n="taxiTitle"></h2>
+          <p class="text-sm leading-relaxed text-slate-600" data-i18n="taxiDesc"></p>
+          <p class="rounded-md border border-slate-100 bg-slate-50/90 px-3 py-2.5 text-xs leading-relaxed text-slate-700 sm:text-sm" data-i18n="taxiSeo"></p>
+          <div class="flex gap-3 rounded-lg border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-slate-800">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white" aria-hidden="true">i</span>
+            <p class="leading-relaxed" data-i18n="tipTaxi"></p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <form class="mx-auto max-w-md space-y-4" id="form-taxi">
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="taxiBase"></span>
+                <input type="number" name="taxibase" min="0" step="0.01" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="taxiPerKm"></span>
+                <input type="number" name="taxipkm" min="0" step="0.01" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="taxiKm"></span>
+                <input type="number" name="taxikm" min="0" step="0.001" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <button type="submit" class="w-full rounded-md bg-blue-600 py-3 text-sm font-semibold text-white hover:bg-blue-700" data-i18n="taxiSubmit"></button>
+            </form>
+            <div class="mx-auto mt-5 max-w-md rounded-lg border border-slate-200 bg-slate-50 p-4 text-sm font-semibold text-blue-800" id="taxi-result" hidden>
+              <p id="taxi-line"></p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Calories MET -->
+        <section id="panel-calories" class="panel space-y-4" aria-labelledby="title-calories" hidden>
+          <h2 id="title-calories" class="font-display text-2xl font-bold text-rose-600 sm:text-[1.75rem]" data-i18n="caloriesTitle"></h2>
+          <p class="text-sm leading-relaxed text-slate-600" data-i18n="caloriesDesc"></p>
+          <p class="rounded-md border border-slate-100 bg-slate-50/90 px-3 py-2.5 text-xs leading-relaxed text-slate-700 sm:text-sm" data-i18n="caloriesSeo"></p>
+          <div class="flex gap-3 rounded-lg border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-slate-800">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white" aria-hidden="true">i</span>
+            <p class="leading-relaxed" data-i18n="tipCalories"></p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <form class="mx-auto max-w-md space-y-4" id="form-calories">
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="caloriesMet"></span>
+                <input type="number" name="calmet" min="0.1" step="0.1" value="4" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="caloriesKg"></span>
+                <input type="number" name="calkg" min="1" step="0.1" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="caloriesMin"></span>
+                <input type="number" name="calmin" min="1" step="1" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <button type="submit" class="w-full rounded-md bg-blue-600 py-3 text-sm font-semibold text-white hover:bg-blue-700" data-i18n="caloriesSubmit"></button>
+            </form>
+            <div class="mx-auto mt-5 max-w-md rounded-lg border border-slate-200 bg-slate-50 p-4 text-sm font-semibold text-blue-800" id="calories-result" hidden>
+              <p id="calories-line"></p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Download time -->
+        <section id="panel-download" class="panel space-y-4" aria-labelledby="title-download" hidden>
+          <h2 id="title-download" class="font-display text-2xl font-bold text-rose-600 sm:text-[1.75rem]" data-i18n="downloadTitle"></h2>
+          <p class="text-sm leading-relaxed text-slate-600" data-i18n="downloadDesc"></p>
+          <p class="rounded-md border border-slate-100 bg-slate-50/90 px-3 py-2.5 text-xs leading-relaxed text-slate-700 sm:text-sm" data-i18n="downloadSeo"></p>
+          <div class="flex gap-3 rounded-lg border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-slate-800">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white" aria-hidden="true">i</span>
+            <p class="leading-relaxed" data-i18n="tipDownload"></p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <form class="mx-auto max-w-md space-y-4" id="form-download">
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="downloadSize"></span>
+                <input type="number" name="dlsize" min="0.000001" step="any" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="downloadUnitPick"></span>
+                <select name="dlunit" class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20">
+                  <option value="mb" data-i18n="downloadUnitMB">MB</option>
+                  <option value="gb" data-i18n="downloadUnitGB">GB</option>
+                </select>
+              </label>
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="downloadMbps"></span>
+                <input type="number" name="dlmbps" min="0.001" step="any" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <button type="submit" class="w-full rounded-md bg-blue-600 py-3 text-sm font-semibold text-white hover:bg-blue-700" data-i18n="downloadSubmit"></button>
+            </form>
+            <div class="mx-auto mt-5 max-w-md rounded-lg border border-slate-200 bg-slate-50 p-4 text-sm font-semibold text-blue-800" id="download-result" hidden>
+              <p id="download-line"></p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Water bill -->
+        <section id="panel-water" class="panel space-y-4" aria-labelledby="title-water" hidden>
+          <h2 id="title-water" class="font-display text-2xl font-bold text-rose-600 sm:text-[1.75rem]" data-i18n="waterTitle"></h2>
+          <p class="text-sm leading-relaxed text-slate-600" data-i18n="waterDesc"></p>
+          <p class="rounded-md border border-slate-100 bg-slate-50/90 px-3 py-2.5 text-xs leading-relaxed text-slate-700 sm:text-sm" data-i18n="waterSeo"></p>
+          <div class="flex gap-3 rounded-lg border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-slate-800">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white" aria-hidden="true">i</span>
+            <p class="leading-relaxed" data-i18n="tipWater"></p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <form class="mx-auto max-w-md space-y-4" id="form-water">
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="waterM3"></span>
+                <input type="number" name="wm3" min="0" step="0.001" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <label class="block">
+                <span class="mb-1.5 block text-sm font-semibold text-slate-800" data-i18n="waterRate"></span>
+                <input type="number" name="wrate" min="0" step="0.01" required class="w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+              </label>
+              <button type="submit" class="w-full rounded-md bg-blue-600 py-3 text-sm font-semibold text-white hover:bg-blue-700" data-i18n="waterSubmit"></button>
+            </form>
+            <div class="mx-auto mt-5 max-w-md rounded-lg border border-slate-200 bg-slate-50 p-4 text-sm font-semibold text-blue-800" id="water-result" hidden>
+              <p id="water-line"></p>
+            </div>
+          </div>
+        </section>
+    </div>
+
+    <footer class="footer-site mt-20 border-t border-slate-200 bg-gradient-to-b from-slate-50 to-white">
+      <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+        <div class="flex flex-col gap-4 border-b border-slate-200/80 pb-10 sm:flex-row sm:items-center sm:justify-between">
+          <a href="#panel-hub" data-panel="hub" data-i18n-aria="brandHomeAria" class="group flex items-start gap-4 rounded-lg text-left text-inherit outline-none ring-blue-500/40 transition hover:opacity-90 focus-visible:ring-2">
+            <span class="text-blue-600/75 mt-0.5 shrink-0 transition group-hover:text-blue-600" aria-hidden="true">
+              <svg class="h-9 w-9 sm:h-10 sm:w-10" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 3h10a2 2 0 012 2v14a2 2 0 01-2 2H7a2 2 0 01-2-2V5a2 2 0 012-2z" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round" fill="currentColor" fill-opacity="0.08"/><path d="M8 7.25h8M8 10h4.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><circle cx="9" cy="14.5" r="1.15" fill="currentColor" opacity="0.85"/><circle cx="12" cy="14.5" r="1.15" fill="currentColor" opacity="0.85"/><circle cx="15" cy="14.5" r="1.15" fill="currentColor" opacity="0.85"/><circle cx="9" cy="17.75" r="1.15" fill="currentColor" opacity="0.85"/><circle cx="15" cy="17.75" r="1.15" fill="currentColor" opacity="0.85"/><rect x="10.35" y="16.6" width="3.3" height="2.5" rx=".45" fill="currentColor" opacity="0.85"/></svg>
+            </span>
+            <div class="min-w-0">
+              <p class="font-display text-xl font-bold tracking-tight text-slate-900" data-i18n="siteName">CalcTools</p>
+              <p class="mt-1 max-w-md text-sm leading-relaxed text-slate-600" data-i18n="footerTagline"></p>
+            </div>
+          </a>
+        </div>
+
+        <div class="mt-12 grid gap-12 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
+          <div class="footer-col min-w-0">
+            <h3 class="mb-4 text-xs font-bold uppercase tracking-[0.12em] text-slate-500" data-i18n="footerColTools"></h3>
+            <ul class="footer-link-list text-sm">
+              <li><a href="#panel-calc" class="footer-link" data-panel="calc"><span data-i18n="navCalc"></span></a></li>
+              <li><a href="#panel-bmi" class="footer-link" data-panel="bmi"><span data-i18n="navBmi"></span></a></li>
+              <li><a href="#panel-height" class="footer-link" data-panel="height"><span data-i18n="navHeight"></span></a></li>
+              <li><a href="#panel-age" class="footer-link" data-panel="age"><span data-i18n="navAge"></span></a></li>
+              <li><a href="#panel-percent" class="footer-link" data-panel="percent"><span data-i18n="navPercent"></span></a></li>
+              <li><a href="#panel-vat" class="footer-link" data-panel="vat"><span data-i18n="navVat"></span></a></li>
+              <li><a href="#panel-tip" class="footer-link" data-panel="tip"><span data-i18n="navTip"></span></a></li>
+              <li><a href="#panel-loan" class="footer-link" data-panel="loan"><span data-i18n="navLoan"></span></a></li>
+              <li><a href="#panel-temp" class="footer-link" data-panel="temp"><span data-i18n="navTemp"></span></a></li>
+              <li><a href="#panel-fuel" class="footer-link" data-panel="fuel"><span data-i18n="navFuel"></span></a></li>
+              <li><a href="#panel-read" class="footer-link" data-panel="read"><span data-i18n="navRead"></span></a></li>
+              <li><a href="#panel-roi" class="footer-link" data-panel="roi"><span data-i18n="navRoi"></span></a></li>
+              <li><a href="#panel-calories" class="footer-link" data-panel="calories"><span data-i18n="navCalories"></span></a></li>
+            </ul>
+          </div>
+          <div class="footer-col min-w-0 border-slate-200 lg:border-l lg:pl-8">
+            <h3 class="mb-4 text-xs font-bold uppercase tracking-[0.12em] text-slate-500" data-i18n="footerColTools2"></h3>
+            <ul class="footer-link-list text-sm">
+              <li><a href="#panel-land" class="footer-link" data-panel="land"><span data-i18n="navLand"></span></a></li>
+              <li><a href="#panel-split" class="footer-link" data-panel="split"><span data-i18n="navSplit"></span></a></li>
+              <li><a href="#panel-discount" class="footer-link" data-panel="discount"><span data-i18n="navDiscount"></span></a></li>
+              <li><a href="#panel-currency" class="footer-link" data-panel="currency"><span data-i18n="navCurrency"></span></a></li>
+              <li><a href="#panel-unit" class="footer-link" data-panel="unit"><span data-i18n="navUnit"></span></a></li>
+              <li><a href="#panel-gold" class="footer-link" data-panel="gold"><span data-i18n="navGold"></span></a></li>
+              <li><a href="#panel-electric" class="footer-link" data-panel="electric"><span data-i18n="navElectric"></span></a></li>
+              <li><a href="#panel-pace" class="footer-link" data-panel="pace"><span data-i18n="navPace"></span></a></li>
+              <li><a href="#panel-compound" class="footer-link" data-panel="compound"><span data-i18n="navCompound"></span></a></li>
+              <li><a href="#panel-days" class="footer-link" data-panel="days"><span data-i18n="navDays"></span></a></li>
+              <li><a href="#panel-taxi" class="footer-link" data-panel="taxi"><span data-i18n="navTaxi"></span></a></li>
+              <li><a href="#panel-download" class="footer-link" data-panel="download"><span data-i18n="navDownload"></span></a></li>
+              <li><a href="#panel-water" class="footer-link" data-panel="water"><span data-i18n="navWater"></span></a></li>
+            </ul>
+          </div>
+          <div class="footer-col min-w-0 border-slate-200 lg:border-l lg:pl-8">
+            <h3 class="mb-4 text-xs font-bold uppercase tracking-[0.12em] text-slate-500" data-i18n="footerColAbout"></h3>
+            <p class="text-sm leading-relaxed text-slate-600" data-i18n="footerAboutP"></p>
+            <p class="mt-4 text-sm leading-relaxed text-slate-600" data-i18n="footerPrivacyP"></p>
+          </div>
+          <div class="footer-col min-w-0 border-slate-200 lg:border-l lg:pl-8">
+            <h3 class="mb-4 text-xs font-bold uppercase tracking-[0.12em] text-slate-500" data-i18n="footerColPartner"></h3>
+            <a href="https://motosiam.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-blue-700 hover:underline">
+              <i class="fa-solid fa-motorcycle text-slate-400" aria-hidden="true"></i>
+              motosiam.com
+            </a>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600" data-i18n="footerMotosiamDesc"></p>
+            <p class="mt-6 text-sm text-slate-700">
+              <span data-i18n="footerCredit"></span>
+              <a href="https://www.instagram.com/ecy.vlog/" target="_blank" rel="noopener noreferrer" class="ml-1 font-medium text-blue-700 hover:underline">Instagram @ecy.vlog</a>
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-10 border-t border-slate-100 pt-6 text-center">
+          <p class="text-xs text-slate-500" data-i18n="footer"></p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
